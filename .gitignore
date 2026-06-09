@@ -1,0 +1,9 @@
+.env
+venv/
+venv311/
+__pycache__/
+chroma_db/
+*.pyc
+*.pyo
+.chroma/
+node_modules
